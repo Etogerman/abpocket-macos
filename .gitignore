@@ -1,0 +1,12 @@
+.DS_Store
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+*.profraw
+*.xcresult
+.swiftpm/
+design-qa-*.png
+ClickCandidates/
+SoundCandidates/
+docs/mockups/
